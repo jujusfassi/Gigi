@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Gigi</title>
+<style>
+  body {
+    text-align: center;
+    background-color: #ffe6f0;
+    font-family: Arial;
+    margin-top: 100px;
+  }
+
+  button {
+    padding: 15px 25px;
+    font-size: 18px;
+    background-color: pink;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+  }
+
+  #respuesta {
+    margin-top: 30px;
+    font-size: 22px;
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+
+<h2>💗</h2>
+<button onclick="mostrarRespuesta()">¿Quién quiere a Gigi?</button>
+
+<div id="respuesta"></div>
+
+<script>
+function mostrarRespuesta() {
+    let opciones = ["nadie uwu", "ju!"];
+    let aleatorio = Math.floor(Math.random() * opciones.length);
+    document.getElementById("respuesta").innerText = opciones[aleatorio];
+}
+</script>
+
+</body>
+</html>
